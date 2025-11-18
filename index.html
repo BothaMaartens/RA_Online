@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- Required meta tags-->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rimfire Ammo Online</title>
+
+        <!-- Bootstrap CSS -->
+        <link 
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+          rel="stylesheet" 
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+          crossorigin="anonymous"
+        />
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            .product-tile {
+                transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+                cursor: pointer;
+                border-radius: 15px;
+                overflow: hidden;
+                border: none;
+            }
+            .product-tile:hover {
+                transform: scale(1.1);
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            }
+            
+        </style> 
+    </head>
+    <body>
+        <!-- Header & Navigation Bar -->
+         <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="Rimfire_Ammo_Online.jpeg" alt="Rimfire Ammo Online" style="height: 120px; margin-right: 10px;">
+                    <span class="fs-4 fw-bold text-white">Rimfire Ammo Online</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+         </nav>
+        
+        <!-- Main Content - Product Grid -->
+        <div class="container my-5">
+            <h1 class="text-center mb-5">Available Products</h1>
+            <div class="row g-4">
+                <!-- Product 1 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-tile h-100">
+                        <img src="product1.jpg" class="card-img-top product-image img-fluid" alt="SK Rifle Match">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">SK Rifle Match</h5>
+                            <p class="card-text">R250.00 - 50 Rounds</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-primary w-100">
+                                    Buy
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-tile h-100">
+                        <img src="product2.jpg" class="card-img-top product-image img-fluid" alt="SK Standard Plus">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">SK Standard Plus</h5>
+                            <p class="card-text">R200.00 - 50 Rounds</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-primary w-100">
+                                    Buy
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-tile h-100">
+                        <img src="product3.jpeg" class="card-img-top product-image img-fluid" alt="GECO">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">GECO</h5>
+                            <p class="card-text">R140.00 - 50 Rounds</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-primary w-100">
+                                    Buy
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-tile h-100">
+                        <img src="product4.jpg" class="card-img-top product-image img-fluid" alt="Federal">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">Federal</h5>
+                            <p class="card-text">R100.00 - 50 Rounds</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-primary w-100">
+                                    Buy
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-tile h-100">
+                        <img src="product5.jpg" class="card-img-top product-image img-fluid" alt="CCI Maxi-Mag">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">CCI Maxi-Mag</h5>
+                            <p class="card-text">R550.00 - 50 Rounds</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-primary w-100">
+                                    Buy
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-tile h-100">
+                        <img src="product6.jpg" class="card-img-top product-image img-fluid" alt="ELEY Match">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">ELEY Match</h5>
+                            <p class="card-text">R350.00 - 50 Rounds</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-primary w-100">
+                                    Buy
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-tile h-100">
+                        <img src="product7.jpg" class="card-img-top product-image img-fluid" alt="SK Long Range Match">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">SK Long Range Match</h5>
+                            <p class="card-text">R280.00 - 50 Rounds</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-primary w-100">
+                                    Buy
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-tile h-100">
+                        <img src="product8.jpg" class="card-img-top product-image img-fluid" alt="CCI Standard">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">CCI Standard</h5>
+                            <p class="card-text">R280.00 - 100 Rounds</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-primary w-100">
+                                    Buy
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-tile h-100">
+                        <img src="product9.jpg" class="card-img-top product-image img-fluid" alt="CCI CB Long">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">CCI CB Long</h5>
+                            <p class="card-text">R380.00 - 100 Rounds</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-primary w-100">
+                                    Buy
+                                </a>    
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-tile h-100">
+                        <img src="product10.jpg" class="card-img-top product-image img-fluid" alt="ELEY Force">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">ELEY Force</h5>
+                            <p class="card-text">R220.00 - 50 Rounds</p>
+                            <div class="mt-auto">   
+                                <a href="#" class="btn btn-primary w-100">
+                                    Buy
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- JavaScript -->
+        <script 
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+          integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+          crossorigin="anonymous"
+        ></script>
+    </body>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-lg-4 text-center text-lg-start mb-3 mb-md-0">
+                    <p class="mb-0">&copy; 2025 Rimfire Ammo Online. All Rights Reserved</p>
+                </div>
+                <div class="col-12 col-lg-8">
+                    <div class="d-flex flex-column flex-md-row justify-content-center align-items-center">
+                        <img src="Rimfire_Ammo_Online.jpeg" alt="Rimfire Ammo Online" style="height: 80px;">
+                        <form class="row g-3 justify-content-center align-items-center">
+                            <div class="col-auto">
+                                <h5 class="mb-0 me-3">--Stay Connected</h5>
+                            </div>
+                            <div class="col-auto">
+                                <label for="email" class="visually-hidden">Email</label>
+                                <input type="email" class="form-control" id="email" placeholder="Your Email">
+                            </div>
+                            <div class="col-auto">
+                                <label for="name" class="visually-hidden">Name</label>
+                                <input type="text" class="form-control" id="name" placeholder="Your Name">
+                            </div>
+                            <div class="col-auto">
+                                <button type="submit" class="btn btn-secondary">Submit</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</html>
